@@ -1,0 +1,1 @@
+Welcome to the OpenWeatherMap-PHP-Api wiki!
