@@ -1,0 +1,1 @@
+© Christian Flach : OpenWeatherMap-PHP-API — A php api to parse weather data from [OpenWeatherMap.org](http://www.OpenWeatherMap.org). :sunny: :rainbow: :moon: 
